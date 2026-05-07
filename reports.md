@@ -4,9 +4,9 @@
 **Ngày thực hiện**: 07/05/2026
 **Submission option**: Option B (GitHub + HuggingFace Hub)  
 **HuggingFace Hub Links**:
-- Model Adapter Baseline (r=16): [macphamthienlong/lab21-qwen2.5-3b-r16](https://huggingface.co/macphamthienlong/lab21-qwen2.5-3b-r16)
-- Model Adapter Target All Layers (r=16): [macphamthienlong/lab21-qwen2.5-3b-r16-all-layers](https://huggingface.co/macphamthienlong/lab21-qwen2.5-3b-r16-all-layers)
-- Model Adapter DoRA (r=16): [macphamthienlong/lab21-qwen2.5-3b-r16-dora](https://huggingface.co/macphamthienlong/lab21-qwen2.5-3b-r16-dora)
+- Model Adapter Baseline (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16)
+- Model Adapter Target All Layers (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers)
+- Model Adapter DoRA (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora)
 
 ---
 
