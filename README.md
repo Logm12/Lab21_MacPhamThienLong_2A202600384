@@ -161,6 +161,17 @@ print(response[len(prompt):])
 
 ---
 
+## Các Mô Hình Adapter Trên Hugging Face
+
+Các tệp trọng số LoRA adapter đã tinh chỉnh tương ứng với từng cấu hình thử nghiệm được lưu trữ đầy đủ tại Hugging Face Hub:
+- **Baseline (r=8)**: [dragonstorm123/qwen2.5-3b-vi-lab21-r8](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r8)
+- **Baseline (r=16)**: [dragonstorm123/qwen2.5-3b-vi-lab21-r16](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16)
+- **Target All Layers (r=16)**: [dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers)
+- **DoRA Variant (r=16)**: [dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora)
+- **Baseline (r=64)**: [dragonstorm123/qwen2.5-3b-vi-lab21-r64](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r64)
+
+---
+
 ## Người thực hiện
 
 - **Họ và tên**: Mạc Phạm Thiên Long - 2A202600384

@@ -4,9 +4,11 @@
 **Ngày thực hiện**: 07/05/2026
 **Submission option**: Option B (GitHub + HuggingFace Hub)  
 **HuggingFace Hub Links**:
+- Model Adapter Baseline (r=8): [dragonstorm123/qwen2.5-3b-vi-lab21-r8](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r8)
 - Model Adapter Baseline (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16)
 - Model Adapter Target All Layers (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers)
 - Model Adapter DoRA (r=16): [dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora)
+- Model Adapter Baseline (r=64): [dragonstorm123/qwen2.5-3b-vi-lab21-r64](https://huggingface.co/dragonstorm123/qwen2.5-3b-vi-lab21-r64)
 
 ---
 

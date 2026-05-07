@@ -22,9 +22,11 @@ except Exception as e:
 
 # Danh sách các adapter cần đẩy lên
 adapters = {
+    "results/r8": "dragonstorm123/qwen2.5-3b-vi-lab21-r8",
     "results/r16": "dragonstorm123/qwen2.5-3b-vi-lab21-r16",
     "results/r16_all_layers": "dragonstorm123/qwen2.5-3b-vi-lab21-r16-all-layers",
-    "results/r16_dora": "dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora"
+    "results/r16_dora": "dragonstorm123/qwen2.5-3b-vi-lab21-r16-dora",
+    "results/r64": "dragonstorm123/qwen2.5-3b-vi-lab21-r64"
 }
 
 for local_dir, repo_id in adapters.items():
